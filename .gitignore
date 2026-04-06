@@ -1,0 +1,10 @@
+data/raw/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
